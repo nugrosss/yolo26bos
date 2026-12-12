@@ -11,13 +11,13 @@ from ultralytics import YOLO
 print("[INFO] Loading YOLO Detection...")
 
 detect_model = YOLO(
-    "/home/firos/yolo26bos/Model3000Data.pt"
+    "Model3000Data.pt"
 )
 
 print("[INFO] Loading YOLO Depth OpenVINO...")
 
 depth_model = YOLO(
-    "/home/firos/yolo26bos/yolo26n-depth_openvino_model"
+    "yolo26n-depth_openvino_model"
 )
 
 print("[INFO] Semua model berhasil dimuat!")

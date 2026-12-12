@@ -4,8 +4,8 @@ import numpy as np
 from ultralytics import YOLO
 
 # Load dua model secara terpisah
-detect_model = YOLO("/home/firos/yolo26bos/Model3000Data.pt")
-depth_model = YOLO("/home/firos/yolo26bos/yolo26n-depth_openvino_model")
+detect_model = YOLO("Model3000Data.pt")
+depth_model = YOLO("yolo26n-depth_openvino_model")
 
 image_path = "bus.jpg"
 
